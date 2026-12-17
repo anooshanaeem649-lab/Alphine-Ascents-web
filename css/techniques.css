@@ -1,0 +1,290 @@
+body{
+    background-color: #101D2C; 
+    color: #D8DCE5; 
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+.logo-center {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+    justify-content: center;                
+}
+
+.menu-links {
+     text-align: center;
+     padding: 15px 0;
+     margin-bottom: 15px;
+}
+
+.techniques-page { 
+    background-color: #101D2C; 
+    color: #D8DCE5; 
+}
+
+.container{ 
+    width: 90%; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 60px 0; 
+}
+
+.section-title{ 
+    text-align: center; 
+    font-size: 36px; 
+    margin-bottom: 40px; 
+    color: #FFFFFF; 
+}
+
+.hero{ 
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../images/header.tec.jpg) center/cover fixed;
+    color: white;
+    padding: 150px 20px;
+    text-align: center;
+}
+
+.hero h1{ 
+    font-size: 50px; 
+    font-weight: bold; 
+}
+
+.hero p{ 
+    font-size: 20px; 
+    margin-top: 15px; 
+}
+
+.intro{ 
+    background: #101D2C; 
+}
+
+.intro-box{ 
+    display: flex; 
+    gap: 40px; 
+    align-items: center; 
+}
+
+.intro-img img{ 
+    width: 100%; 
+    border-radius: 12px; 
+}
+
+.intro-text h2{ 
+    font-size: 28px; 
+    margin-bottom: 15px; 
+    color: #B175E7; 
+}
+
+@media(max-width: 768px){ 
+    .intro-box{ 
+    flex-direction: column; 
+} 
+}
+
+.technique-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+}
+
+.tech-card{ 
+    background: #0A141E;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid #1A2A3A;
+    transition: 0.4s;
+    height: 100%;
+}
+
+.card-img-wrapper{ 
+    overflow: hidden; 
+}
+
+.tech-card img{ 
+    width: 100%; 
+    height: 220px; 
+    object-fit: cover; 
+    transition: transform 0.4s ease; 
+}
+
+.tech-card .card-body{ 
+    padding: 25px; 
+}
+
+.tech-card h3{ 
+    color: #B175E7; 
+    margin-bottom: 15px; 
+    font-size: 20px; 
+}
+
+.tech-card h5{ 
+    color: #FFFFFF; 
+    margin-bottom: 10px; 
+}
+
+.tech-card ul{ 
+    list-style: none; 
+    padding-left: 0; 
+}
+
+.tech-card ul li{ 
+    margin-bottom: 8px; 
+}
+
+.tech-card ul li:before { 
+    content: "✓ "; 
+    color: #B175E7; 
+    margin-right: 8px; 
+}
+
+.tech-card:hover{
+    border-color: #B175E7;
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(177, 117, 231, 0.6);
+}
+
+.tech-card:hover img{ 
+    transform: scale(1.1); 
+}
+
+.equip-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 25px; 
+    text-align: center; 
+}
+
+.equip-item{ 
+    background: #0A141E; 
+    padding: 15px; 
+    border-radius: 12px; 
+    border: 1px solid #1A2A3A; 
+}
+
+.equip-item img{ 
+    width: 100%; 
+    height: 180px; 
+    object-fit: cover; 
+    border-radius: 8px; 
+}
+
+.equip-item h4{ 
+    margin-top: 10px; 
+    color: #B175E7; 
+}
+
+.safety{ 
+    background: #0A141E; 
+}
+
+.safety-box{ 
+    display: flex; 
+    gap: 30px; 
+    align-items: center; 
+    padding: 30px; 
+    border-radius: 12px; 
+}
+
+.safety-box img{ 
+    width: 50%; 
+    border-radius: 8px; 
+}
+
+.safety-box h3{ 
+    color: #B175E7; 
+    font-size: 28px; 
+}
+
+@media(max-width: 768px){ 
+    .safety-box{ 
+        flex-direction: column; 
+    } 
+    .safety-box img{ 
+        width: 100%; 
+    } 
+}
+
+.tips-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; 
+}
+
+.tip-card{ 
+    background: #0A141E; 
+    border: 2px solid #B175E7; 
+    color: white; 
+    padding: 25px; 
+    border-radius: 12px; 
+    text-align: center; 
+    transition: 0.3s; 
+}
+
+.tip-card:hover{
+    transform: translateY(-5px); 
+    box-shadow: 0 0 15px rgba(177, 117, 231, 0.4); 
+}
+
+.tip-card h4{ 
+    margin-bottom: 10px; 
+    color: #B175E7; 
+}
+
+@media(max-width: 992px){ 
+    .technique-grid{ 
+        grid-template-columns: repeat(2, 1fr); 
+    } 
+    .equip-grid{ 
+        grid-template-columns: repeat(2, 1fr); 
+    } 
+    .tips-grid{ 
+        grid-template-columns: repeat(2, 1fr); 
+    } 
+}
+
+@media(max-width: 600px){ 
+    .technique-grid{ 
+        grid-template-columns: 1fr; 
+    } 
+}
+
+.footer{
+    background-color: #0A141E;
+    color: #D8DCE5;
+    padding: 60px 0 20px 0;
+}
+
+@media (max-width: 768px) {
+  .container { 
+    width: 92%; 
+    padding: 30px 0; 
+}
+  .hero { 
+    padding: 95px 16px; 
+    background-attachment: scroll; 
+}
+  .hero h1 { 
+    font-size: clamp(30px, 8vw, 42px); 
+}
+  .hero p { 
+    font-size: 17px; 
+}
+  .section-title { 
+    font-size: clamp(26px, 7vw, 34px); 
+}
+  .tech-card .card-body { 
+    padding: 20px; 
+}
+  .safety-box { 
+    padding: 22px; 
+}
+}
+
+@media (max-width: 600px) {
+  .technique-grid, .equip-grid, .tips-grid{ 
+    grid-template-columns: 1fr; 
+}
+  .equip-item img { 
+    height: 210px; 
+}
+}

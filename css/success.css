@@ -1,0 +1,313 @@
+body{
+    background-color: #101D2C; 
+    color: #D8DCE5; 
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+.logo-center {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+    justify-content: center;                
+}
+
+.menu-links {
+     text-align: center;
+     padding: 15px 0;
+     margin-bottom: 15px;
+}
+
+.success-page{ 
+    background-color: #101D2C; 
+    color: #D8DCE5; 
+}
+
+.container{ 
+    width: 90%; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 40px 0; 
+}
+
+.section-title{ 
+    text-align: center; 
+    font-size: 36px; 
+    margin-bottom: 40px; 
+    color: #FFFFFF; 
+}
+
+.hero-success{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url(../images/success.jpg) center/cover;
+    color: white; 
+    height: 80vh; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+    padding: 0 20px;
+}
+
+.hero-success h1{ 
+    font-size: 20px; 
+    color: #ebe8ee; 
+    letter-spacing: 3px; 
+}
+
+.hero-success h2{ 
+    font-size: 44px; 
+    font-weight: bold; 
+    margin: 10px 0; 
+}
+
+.hero-success .sub-text{ 
+    font-size: 18px; 
+    max-width: 700px; 
+    margin: 15px auto 0; 
+}
+
+.featured-stories, .success-factors, .pakistan-stories, .lessons, .final-message { 
+    padding: 40px 0; 
+}
+
+.story-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px; 
+}
+
+.story-card{ 
+    background: #192B42; 
+    border-radius: 12px; 
+    overflow: hidden; 
+    border: 2px solid #B175E7; 
+    transition: 0.4s; 
+}
+
+.story-img-wrapper{ 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.story-card img{ 
+    width: 100%; 
+    height: 280px; 
+    object-fit: cover; 
+    transition: transform 0.4s ease; 
+}
+
+.year-label{ 
+    position: absolute; 
+    top: 15px; 
+    right: 15px; 
+    background: #B175E7; 
+    color: #101D2C; 
+    padding: 5px 15px; 
+    border-radius: 20px; 
+    font-weight: bold; 
+    font-size: 14px; 
+}
+
+.story-body{ 
+    padding: 25px; 
+}
+
+.story-body h3{ 
+    color: #FFFFFF; 
+    font-size: 20px; 
+    margin-bottom: 10px; 
+}
+
+.story-body h4{ 
+    color: #B175E7; 
+    font-size: 22px; 
+    margin-bottom: 15px; 
+}
+
+.story-body p{ 
+    margin-bottom: 15px; 
+    line-height: 1.7; 
+}
+
+.achievement{ 
+    background: #0A141E; 
+    padding: 12px; 
+    border-left: 3px solid #B175E7; 
+    color: #D8DCE5; 
+}
+
+.achievement i{ 
+    color: #B175E7; 
+    margin-right: 8px; 
+}
+
+.story-card:hover{ 
+    transform: translateY(-8px); 
+    box-shadow: 0 0 25px rgba(177, 117, 231, 0.6); 
+}
+
+.story-card:hover img{ 
+    transform: scale(1.05); 
+}
+
+.factors-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 25px; 
+}
+
+.factor-card{ 
+    background: #192B42; 
+    border: 2px solid #B175E7; 
+    padding: 30px 20px; 
+    border-radius: 12px; 
+    text-align: center; 
+    transition: 0.3s; 
+}
+
+.factor-card i{ 
+    font-size: 40px; 
+    color: #B175E7; 
+    margin-bottom: 15px; 
+}
+
+.factor-card h4{ 
+    color: #FFFFFF; 
+    margin-bottom: 10px; 
+}
+
+.factor-card:hover{ 
+    transform: translateY(-5px); 
+    box-shadow: 0 0 15px rgba(177, 117, 231, 0.4); 
+}
+
+.pak-intro{ 
+    text-align: center; 
+    max-width: 900px; 
+    margin: 0 auto 40px; 
+    font-size: 18px; 
+}
+
+.pak-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+}
+
+.pak-card{ 
+    background: #192B42; 
+    border-radius: 12px; 
+    overflow: hidden; 
+    border: 2px solid #B175E7; 
+    text-align: center; 
+}
+
+.pak-card img{ 
+    width: 100%; 
+    height: 220px; 
+    object-fit: cover; 
+}
+
+.pak-card h3{ 
+    color: #FFFFFF; 
+    padding: 15px 0 5px; 
+}
+
+.pak-card p{ 
+    color: #B175E7; 
+    padding-bottom: 15px; 
+}
+
+.lessons{ 
+    text-align: center; 
+}
+
+.lessons p{ 
+    max-width: 900px; 
+    margin: auto; 
+    font-size: 18px; 
+    line-height: 1.8; 
+}
+
+.final-message{ 
+    text-align: center; 
+    background: #192B42; 
+    border-top: 2px solid #B175E7; 
+    padding: 60px 20px; 
+}
+
+.final-message h2{ 
+    color: #B175E7; 
+    margin-bottom: 20px; 
+    font-size: 32px; 
+}
+
+.final-message p{ 
+    max-width: 800px; 
+    margin: auto; 
+    font-size: 18px; 
+}
+
+@media(max-width: 992px){ 
+    .story-grid{ 
+    grid-template-columns: 1fr; 
+    }
+    .factors-grid{ 
+     grid-template-columns: repeat(2, 1fr); 
+     } 
+    .pak-grid{ 
+     grid-template-columns: 1fr; 
+     } 
+}
+
+@media(max-width: 768px){ 
+    .factors-grid{ 
+    grid-template-columns: 1fr; 
+    } 
+}
+
+.footer{
+    background-color: #0A141E;
+    color: #D8DCE5;
+    padding: 60px 0 20px 0;
+}
+
+@media (max-width: 768px) {
+  .container { 
+    width: 92%; 
+    padding: 28px 0; 
+}
+  .hero-success { 
+    height: auto; 
+    min-height: 60vh; 
+    padding: 55px 16px; 
+}
+  .hero-success h1 { 
+    font-size: 17px; 
+    letter-spacing: 1px; 
+}
+  .hero-success h2 { 
+    font-size: clamp(28px, 7vw, 38px); 
+}
+  .section-title { 
+    font-size: clamp(26px, 7vw, 34px); 
+}
+  .story-card img, .pak-card img{ 
+    height: 220px; 
+}
+  .story-body { 
+    padding: 20px; 
+}
+}
+
+@media (max-width: 600px) {
+  .final-message { 
+    padding: 40px 16px; 
+}
+  .final-message h2 { 
+    font-size: 28px; 
+}
+  .final-message p { 
+    font-size: 16px; 
+}
+}

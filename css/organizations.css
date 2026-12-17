@@ -1,0 +1,330 @@
+body{
+    background-color: #101D2C; 
+    color: #D8DCE5; 
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+.logo-center {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+    justify-content: center;                
+}
+
+.menu-links {
+     text-align: center;
+     padding: 15px 0;
+     margin-bottom: 15px;
+}
+
+.organizations-page { 
+    background-color: #101D2C; 
+    color: #D8DCE5; 
+}
+
+.container{ 
+    width: 90%; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 40px 0; 
+}
+
+.section-title{ 
+    text-align: center; 
+    font-size: 36px; 
+    margin-bottom: 40px; 
+    color: #FFFFFF; 
+}
+
+.hero-org{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url(../images/orlogof.jpg) center/cover;
+    color: white; 
+    height: 80vh; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+    padding: 0 20px;
+}
+
+.hero-org h1{ 
+    font-size: 20px; 
+    color: #B175E7; 
+    letter-spacing: 3px; 
+}
+
+.hero-org h2{
+    font-size: 44px; 
+    font-weight: bold; 
+    margin: 10px 0; 
+}
+
+.hero-org .sub-text{ 
+    font-size: 18px; 
+    max-width: 700px; 
+    margin: 15px auto 0; 
+}
+
+.intro-org, .international-org, .map-section, .org-types, .how-help, .why-join, .conclusion-org{ padding: 40px 0; 
+}
+
+.intro-box, .help-box{ 
+    display: flex; 
+    gap: 40px; 
+    align-items: center; 
+}
+
+.intro-img img, .help-img img{ 
+    width: 100%; 
+    border-radius: 12px; 
+}
+
+.intro-text h2, .help-text h2{ 
+    color: #B175E7; 
+    font-size: 28px; 
+    margin-bottom: 15px; 
+}
+
+.org-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px; 
+}
+
+.org-card{ 
+    background: #192B42; 
+    border-radius: 12px; 
+    padding: 30px; 
+    border: 2px solid #1A2A3A; 
+    transition: 0.4s; 
+}
+
+.org-card .org-logo img{ 
+    width: 80px; 
+    height: 80px; 
+    object-fit: contain; 
+    margin-bottom: 15px; 
+    background: white; 
+    padding: 10px; 
+    border-radius: 8px; 
+}
+
+.org-card h3{ 
+    color: #FFFFFF; 
+    margin-bottom: 10px; 
+}
+
+.org-type{ 
+    color: #B175E7; 
+    font-weight: bold; 
+    margin-bottom: 5px; 
+}
+
+.org-location{ 
+    color: #D8DCE5; 
+    margin-bottom: 15px; 
+}
+
+.org-location i{ 
+    color: #B175E7; 
+    margin-right: 8px; 
+}
+
+.org-card ul{ 
+    list-style: none; 
+    padding-left: 0; 
+    margin: 15px 0; 
+}
+
+.org-card ul li{ 
+    margin-bottom: 8px; 
+}
+
+.org-card ul li:before{ 
+    content: "✓ "; 
+    color: #B175E7; 
+    margin-right: 8px; 
+}
+
+.org-link{ 
+    color: #B175E7; 
+    text-decoration: none; 
+    font-weight: bold; 
+    display: inline-block; 
+    margin-top: 10px; 
+}
+
+.org-link:hover{ 
+    text-decoration: underline; 
+    color: #FFFFFF; 
+}
+
+.org-card:hover{ 
+    border-color: #B175E7; 
+    transform: translateY(-8px); 
+    box-shadow: 0 0 25px rgba(177, 117, 231, 0.6); 
+}
+
+.map-wrapper{ 
+    border-radius: 12px; 
+    overflow: hidden; 
+}
+
+.map-note{ 
+    text-align: center; 
+    margin-top: 20px; 
+    font-style: italic; 
+    max-width: 800px; 
+    margin: 20px auto 0; 
+}
+
+.type-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 25px; }
+
+.type-card{ 
+    background: #192B42; 
+    border: 2px solid #B175E7; 
+    padding: 30px 20px; 
+    border-radius: 12px; 
+    text-align: center; 
+    transition: 0.3s; 
+}
+
+.type-card i{ 
+    font-size: 40px; 
+    color: #B175E7; 
+    margin-bottom: 15px; 
+}
+
+.type-card:hover{ 
+    transform: translateY(-5px); 
+    box-shadow: 0 0 15px rgba(177, 117, 231, 0.4); 
+}
+
+.help-text ul{ 
+    list-style: none; 
+    padding-left: 0; 
+}
+
+.help-text ul li{ 
+    margin-bottom: 12px; 
+}
+
+.help-text ul li i{ 
+    color: #B175E7; 
+    margin-right: 10px; 
+}
+
+.benefit-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+}
+
+.benefit-card{ 
+    background: #192B42; 
+    border: 2px solid #B175E7; 
+    padding: 40px 25px; 
+    border-radius: 12px; 
+    text-align: center; 
+}
+
+.benefit-card i{ 
+    font-size: 50px; 
+    color: #B175E7; 
+    margin-bottom: 20px; 
+}
+
+.benefit-card h3{ 
+    color: #FFFFFF; 
+    margin-bottom: 15px; 
+}
+
+.conclusion-org{ 
+    text-align: center; 
+    background: #192B42; 
+    border-top: 2px solid #B175E7; 
+    padding: 40px 20px; 
+}
+
+.conclusion-org h2{ 
+    color: #B175E7; 
+    margin-bottom: 20px; 
+}
+
+.conclusion-org p{ 
+    max-width: 800px; 
+    margin: auto; 
+    font-size: 18px; 
+}
+
+@media(max-width: 992px){ 
+    .org-grid{ 
+        grid-template-columns: 1fr; 
+    } 
+    .type-grid{ 
+        grid-template-columns: repeat(2, 1fr); 
+    } 
+    .benefit-grid{ 
+        grid-template-columns: 1fr; 
+    } 
+}
+
+@media(max-width: 768px){ 
+    .intro-box, .help-box{ 
+        flex-direction: column; 
+    } 
+    .type-grid{ 
+        grid-template-columns: 1fr; 
+    } 
+}
+
+.footer{
+    background-color: #0A141E;
+    color: #D8DCE5;
+    padding: 60px 0 20px 0;
+}
+
+@media (max-width: 768px) {
+  .container { 
+    width: 92%; 
+    padding: 28px 0; 
+}
+  .hero-org { 
+    height: auto; 
+    min-height: 60vh; 
+    padding: 55px 16px; 
+}
+  .hero-org h1 { 
+    font-size: 17px; 
+    letter-spacing: 1px; 
+}
+  .hero-org h2 { 
+    font-size: clamp(28px, 7vw, 38px); 
+}
+  .section-title { 
+    font-size: clamp(26px, 7vw, 34px); 
+}
+  .intro-box, .help-box { 
+    gap: 24px; 
+}
+  .org-card, .benefit-card { 
+    padding: 22px 18px; 
+}
+  .map-wrapper iframe { 
+    width: 100%; 
+    min-height: 280px; 
+}
+}
+
+@media (max-width: 600px) {
+  .conclusion-org { 
+    padding: 32px 16px; 
+}
+  .conclusion-org p { 
+    font-size: 16px; 
+}
+}

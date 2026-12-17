@@ -1,0 +1,328 @@
+body{
+    background-color: #101D2C; 
+    color: #D8DCE5; 
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+.logo-center {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+    justify-content: center;                
+}
+
+.menu-links {
+     text-align: center;
+     padding: 15px 0;
+     margin-bottom: 15px;
+}
+
+.guidelines-page { 
+    background-color: #101D2C; 
+    color: #D8DCE5; 
+}
+
+.container{ 
+    width: 90%; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 40px 0; 
+}
+
+.section-title{ 
+    text-align: center; 
+    font-size: 36px; 
+    margin-bottom: 20px; 
+    color: #FFFFFF; 
+}
+
+.section-desc{ 
+    text-align: center; 
+    max-width: 900px; 
+    margin: 0 auto 40px; 
+    font-size: 17px; 
+}
+
+.hero-guidelines{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url(../images/home7.jpg) center/cover;
+    color: white; 
+    height: 80vh; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+    padding: 0 20px;
+}
+
+.hero-guidelines h1{ 
+    font-size: 20px; 
+    color: #B175E7; 
+    letter-spacing: 3px; 
+}
+
+.hero-guidelines h2{ 
+    font-size: 44px; 
+    font-weight: bold; 
+    margin: 10px 0; 
+}
+
+.guideline-section{ 
+    padding: 60px 0; 
+}
+
+.alt-bg{ 
+    background: #0A141E; 
+}
+
+.guide-intro{ 
+    display: flex; 
+    gap: 40px; 
+    align-items: center; 
+    margin-bottom: 40px; 
+}
+
+.guide-intro img{ 
+    width: 45%; 
+    border-radius: 12px; 
+    border: 2px solid #B175E7; 
+}
+
+.guide-intro h2{ 
+    color: #B175E7; 
+    font-size: 28px; 
+    margin-bottom: 15px; 
+}
+
+.guide-intro ul{ 
+    list-style: none; 
+    padding: 0; 
+}
+
+.guide-intro ul li{ 
+    margin-bottom: 10px; 
+}
+
+.guide-intro ul li i{ 
+    color: #B175E7; 
+    margin-right: 8px; 
+}
+
+.mini-card-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 25px; 
+}
+
+.mini-card{
+    background: #192B42; 
+    border: 2px solid #1A2A3A; 
+    padding: 25px 15px; 
+    border-radius: 12px; 
+    text-align: center;
+    transition: all 0.4s ease;
+}
+
+.mini-card:hover{
+    border-color: #B175E7;
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(177, 117, 231, 0.5);
+}
+
+.mini-card i{ 
+    font-size: 35px; 
+    color: #B175E7; 
+    margin-bottom: 15px; 
+}
+
+.mini-card h4{ 
+    color: #FFFFFF; 
+    font-size: 16px; 
+}
+
+.equipment-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 25px; 
+}
+
+.equip-card{
+    background: #192B42; 
+    border: 2px solid #B175E7; 
+    padding: 30px 15px; 
+    border-radius: 12px; 
+    text-align: center;
+    transition: all 0.4s ease;
+}
+
+.equip-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(177, 117, 231, 0.6);
+}
+
+.equip-card i{ 
+    font-size: 40px; 
+    color: #B175E7; 
+    margin-bottom: 15px; 
+}
+
+.alert-card{
+    background: #192B42; 
+    border-left: 4px solid #B175E7; 
+    padding: 30px; 
+    border-radius: 8px; 
+    display: flex; 
+    gap: 20px; 
+    align-items: center;
+}
+
+.alert-card i{ 
+    font-size: 40px; 
+    color: #B175E7; 
+}
+
+.alert-card h3{ 
+    color: #B175E7; 
+    margin-bottom: 10px; 
+}
+
+.quick-reminder{ 
+    padding: 60px 0; 
+    background: #0A141E; 
+}
+
+.reminder-grid{ 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+}
+
+.reminder-card{
+    background: #192B42; 
+    border: 2px solid #B175E7; 
+    padding: 30px; 
+    border-radius: 12px; 
+    text-align: center;
+    transition: all 0.4s ease;
+}
+
+.reminder-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px rgba(177, 117, 231, 0.5);
+}
+
+.reminder-card i{ 
+    font-size: 45px; 
+    color: #B175E7; 
+    margin-bottom: 15px; 
+}
+
+.reminder-card h4{ 
+    color: #FFFFFF; 
+    margin-bottom: 10px; 
+}
+
+.resource-link-card{
+    background: #192B42; 
+    border: 2px solid #B175E7; 
+    padding: 30px; 
+    border-radius: 12px; 
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.resource-link-card:hover{ 
+    box-shadow: 0 0 20px rgba(177, 117, 231, 0.4); 
+}
+
+.resource-link-card h3{ 
+    color: #FFFFFF; 
+    margin-bottom: 10px; 
+}
+
+.resource-link-card a{ 
+    color: #B175E7; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+
+.closing-guidelines{
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(../images/ice1.jpg) center/cover;
+    padding: 80px 0; 
+    text-align: center;
+}
+
+.closing-guidelines h2{ 
+    color: #B175E7; 
+    font-size: 32px; 
+    margin-bottom: 20px; 
+}
+
+@media(max-width: 992px){ 
+    .guide-intro{ 
+        flex-direction: column; 
+    } 
+    .guide-intro img{ 
+        width: 100%; 
+    } 
+    .mini-card-grid{ 
+        grid-template-columns: repeat(2, 1fr); 
+    } 
+    .equipment-grid{ 
+        grid-template-columns: repeat(3, 1fr); 
+    } 
+    .reminder-grid{ 
+        grid-template-columns: repeat(2, 1fr); 
+    } 
+}
+
+@media(max-width: 768px){ 
+    .mini-card-grid, .equipment-grid, .reminder-grid{ 
+        grid-template-columns: 1fr; 
+    } 
+}
+
+.footer{
+    background-color: #0A141E;
+    color: #D8DCE5;
+    padding: 60px 0 20px 0;
+}
+
+@media (max-width: 768px) {
+  .container { 
+    width: 92%; 
+    padding: 28px 0; 
+}
+  .hero-guidelines { 
+    height: auto; 
+    min-height: 60vh; 
+    padding: 55px 16px; 
+}
+  .hero-guidelines h1 { 
+    font-size: 17px; 
+    letter-spacing: 1px; 
+}
+  .hero-guidelines h2 { 
+    font-size: clamp(28px, 7vw, 38px); 
+}
+  .guideline-section, .quick-reminder{ 
+    padding: 38px 0; 
+}
+  .alert-card { 
+    flex-direction: column; 
+    text-align: center; 
+    padding: 22px; 
+}
+}
+
+@media (max-width: 600px) {
+  .section-title { 
+    font-size: clamp(26px, 7vw, 34px); 
+}
+  .resource-link-card { 
+    padding: 20px; 
+}
+  .closing-guidelines { 
+    padding: 55px 16px; 
+}
+}
